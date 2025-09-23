@@ -38,6 +38,12 @@ const Dashboard = () => {
           </div>
         )}
       </div>
+      <Link to="/create" className="no-underline">
+        <button className="create-poll-button">
+          Create New Poll
+        </button>
+      </Link>
+
     </div>
   );
 };
